@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SUSHI — Checkout</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo-link" href="index.html">
+      <div class="logo-placeholder" data-img-src="images/logo.png">
+        <img src="images/logo.png" alt="SUSHI Logo">
+        <span><img src="Group 3 (1).png"></span>
+      </div>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html" class="">Home</a>
+      <a href="index.html#about" class="">About us</a>
+      <a href="basket.html" class="active">Basket<span class="basket-count" id="basket-count">0</span></a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div id="status-message" class="status-message"></div>
+
+    <form id="checkout-form" class="checkout-form">
+      <div class="field-group">
+        <label class="field-label" for="card-number">Card Number</label>
+        <input class="field-input" id="card-number" type="text" placeholder="XXXX-XXXX-XXXX-XXXX" required>
+      </div>
+
+      <div class="field-group">
+        <label class="field-label" for="card-name">Name</label>
+        <input class="field-input" id="card-name" type="text" placeholder="XXXXXXXXX XXXXXXXX" required>
+      </div>
+
+      <div class="field-group">
+        <label class="field-label" for="card-cvv">CVV</label>
+        <input class="field-input" id="card-cvv" type="text" maxlength="4" placeholder="XXX" required>
+      </div>
+
+      <div class="field-group">
+        <label class="field-label" for="card-date">Date</label>
+        <input class="field-input" id="card-date" type="text" maxlength="5" placeholder="00/00" required>
+      </div>
+
+      <button class="buy-btn" type="submit">Buy</button>
+    </form>
+  </main>
+
+  <footer class="site-footer"></footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
