@@ -1,22 +1,22 @@
 const MENU_ITEMS = [
-  { id: "maguro", name: "Maguro", sub: "Thunfisch Nigiri", jp: "本鮪の握り", price: 12.80, image: "" },
-  { id: "chu-toro", name: "Chu Toro", sub: "Leicht fettiger Thunfisch Nigiri", jp: "中トロの握り", price: 14.80, image: "" },
-  { id: "toro", name: "Toro", sub: "Fettiger Thunfisch Nigiri", jp: "トロの握り", price: 17.80, image: "" },
-  { id: "aburi-toro", name: "Aburi Toro", sub: "Flambierter Fettiger Thunfisch Nigiri", jp: "炙りトロの握り", price: 18.80, image: "" },
-  { id: "sake", name: "Sake", sub: "Lachs Nigiri", jp: "鮭の握り", price: 9.80, image: "" },
-  { id: "toro-salmon", name: "Toro Salmon", sub: "Fettiger Lachs Nigiri", jp: "トロサーモンの握り", price: 10.80, image: "" },
-  { id: "aburi-sake", name: "Aburi Sake", sub: "Flambierter Lachs Nigiri", jp: "炙り鮭の握り", price: 10.80, image: "" },
-  { id: "aburi-toro-salmon", name: "Aburi Toro Salmon", sub: "Flambierter fettiger Lachs Nigiri", jp: "炙りトロサーモンの握り", price: 11.80, image: "" },
-  { id: "sake-ikura-gunkan", name: "Sake Ikura Gunkan", sub: "Lachs & Ikura Gunkan", jp: "鮭いくら軍艦", price: 13.80, image: "" },
-  { id: "unagi", name: "Unagi", sub: "Gegrillter Aal Nigiri", jp: "うなぎの握り", price: 11.80, image: "" },
-  { id: "hamachi", name: "Hamachi", sub: "Jpn. Gelbschwanzmakrele Nigiri", jp: "日本産ハマチの握り", price: 10.80, image: "" },
-  { id: "uni-gunkan", name: "Uni Gunkan", sub: "Seeigel Gunkan", jp: "うに軍艦", price: 17.80, image: "" },
-  { id: "aburi-hotate", name: "Aburi Hotate", sub: "Flambierte Jakobsmuschel Nigiri", jp: "北海道産炙り帆立の握り", price: 10.80, image: "" },
-  { id: "ebi", name: "Ebi", sub: "Gekochte Garnelen Nigiri", jp: "海老の握り", price: 7.80, image: "" },
-  { id: "oo-ebi", name: "Oo Ebi", sub: "Blanchierte Wildfang Riesengarnele Nigiri", jp: "大海老の握り", price: 12.80, image: "" },
-  { id: "shime-saba", name: "Shime Saba", sub: "Eingelegte Makrele Nigiri", jp: "しめ鯖の握り", price: 8.80, image: "" },
-  { id: "tamago", name: "Tamago", sub: "Omelette Nigiri", jp: "玉子の握り", price: 5.80, image: "" },
-  { id: "saba-bou-sushi", name: "Saba Bou Sushi", sub: "Gepresste Makrele Sushi", jp: "鯖の棒寿司", price: 21.80, image: "" }
+  { id: "maguro", name: "Maguro", sub: "Thunfisch Nigiri", jp: "本鮪の握り", price: 12.80, image: "images/maguro.png" },
+  { id: "chu-toro", name: "Chu Toro", sub: "Leicht fettiger Thunfisch Nigiri", jp: "中トロの握り", price: 14.80, image: "images/chu-toro.png" },
+  { id: "toro", name: "Toro", sub: "Fettiger Thunfisch Nigiri", jp: "トロの握り", price: 17.80, image: "images/toro.png" },
+  { id: "aburi-toro", name: "Aburi Toro", sub: "Flambierter Fettiger Thunfisch Nigiri", jp: "炙りトロの握り", price: 18.80, image: "images/aburi-toro.png" },
+  { id: "sake", name: "Sake", sub: "Lachs Nigiri", jp: "鮭の握り", price: 9.80, image: "images/sake.png" },
+  { id: "toro-salmon", name: "Toro Salmon", sub: "Fettiger Lachs Nigiri", jp: "トロサーモンの握り", price: 10.80, image: "images/toro-salmon.png" },
+  { id: "aburi-sake", name: "Aburi Sake", sub: "Flambierter Lachs Nigiri", jp: "炙り鮭の握り", price: 10.80, image: "images/aburi-sake.png" },
+  { id: "aburi-toro-salmon", name: "Aburi Toro Salmon", sub: "Flambierter fettiger Lachs Nigiri", jp: "炙りトロサーモンの握り", price: 11.80, image: "images/aburi-toro-salmon.png" },
+  { id: "sake-ikura-gunkan", name: "Sake Ikura Gunkan", sub: "Lachs & Ikura Gunkan", jp: "鮭いくら軍艦", price: 13.80, image: "images/sake-ikura-gunkan.png" },
+  { id: "unagi", name: "Unagi", sub: "Gegrillter Aal Nigiri", jp: "うなぎの握り", price: 11.80, image: "images/unagi.png" },
+  { id: "hamachi", name: "Hamachi", sub: "Jpn. Gelbschwanzmakrele Nigiri", jp: "日本産ハマチの握り", price: 10.80, image: "images/hamachi.png" },
+  { id: "uni-gunkan", name: "Uni Gunkan", sub: "Seeigel Gunkan", jp: "うに軍艦", price: 17.80, image: "images/uni-gunkan.png" },
+  { id: "aburi-hotate", name: "Aburi Hotate", sub: "Flambierte Jakobsmuschel Nigiri", jp: "北海道産炙り帆立の握り", price: 10.80, image: "images/aburi-hotate.png" },
+  { id: "ebi", name: "Ebi", sub: "Gekochte Garnelen Nigiri", jp: "海老の握り", price: 7.80, image: "images/ebi.png" },
+  { id: "oo-ebi", name: "Oo Ebi", sub: "Blanchierte Wildfang Riesengarnele Nigiri", jp: "大海老の握り", price: 12.80, image: "images/oo-ebi.png" },
+  { id: "shime-saba", name: "Shime Saba", sub: "Eingelegte Makrele Nigiri", jp: "しめ鯖の握り", price: 8.80, image: "images/shime-saba.png" },
+  { id: "tamago", name: "Tamago", sub: "Omelette Nigiri", jp: "玉子の握り", price: 5.80, image: "images/tamago.png" },
+  { id: "saba-bou-sushi", name: "Saba Bou Sushi", sub: "Gepresste Makrele Sushi", jp: "鯖の棒寿司", price: 21.80, image: "images/saba-bou-sushi.png" }
 ];
 
 const BASKET_KEY = "sushi_basket_v1";
@@ -37,24 +37,11 @@ function saveBasket(items) {
 function updateBasketCounter() {
   const countEl = document.getElementById("basket-count");
   if (!countEl) return;
-  const basket = getBasket();
-  countEl.textContent = basket.length;
+  countEl.textContent = getBasket().length;
 }
 
 function formatPrice(value) {
   return value.toFixed(2).replace(".", ",") + "€";
-}
-
-function initImageSlots() {
-  document.querySelectorAll("[data-img-src]").forEach((slot) => {
-    const src = slot.getAttribute("data-img-src");
-    const img = slot.querySelector("img");
-    if (src && img) {
-      img.src = src;
-      img.onload = () => slot.classList.add("has-image");
-      img.onerror = () => slot.classList.remove("has-image");
-    }
-  });
 }
 
 function renderMenu() {
@@ -67,9 +54,8 @@ function renderMenu() {
     card.className = "dish-card";
     card.innerHTML = `
       <div>
-        <div class="photo-slot" data-img-src="${item.image}">
+        <div class="photo-slot">
           <img src="${item.image}" alt="${item.name}">
-          <span>Место для фото<br>(${item.name})</span>
         </div>
         <div class="dish-body">
           <div class="dish-title">${item.name}</div>
@@ -94,8 +80,6 @@ function renderMenu() {
       showStatus(`Добавлено в корзину: ${item.name} (${formatPrice(item.price)})`);
     });
   });
-
-  initImageSlots();
 }
 
 function renderBasket() {
@@ -178,7 +162,6 @@ function showStatus(message) {
 
 document.addEventListener("DOMContentLoaded", () => {
   updateBasketCounter();
-  initImageSlots();
   renderMenu();
   renderBasket();
   initCheckout();
